@@ -13,7 +13,6 @@ class CartPage(BasePage):
 
     def start_checkout(self):
         """Utilise la méthode click de BasePage pour garantir l'attente du bouton."""
-        # self.click utilise en interne WebDriverWait + expected_conditions
         self.click(self.CHECKOUT_BTN)
         
     def get_first_item_name(self):
