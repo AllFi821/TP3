@@ -1,0 +1,18 @@
+2026-05-12 11:45:49,715 - SauceDemoTests - INFO - Début Scénario 1 : Connexion réussie
+2026-05-12 11:45:50,468 - SauceDemoTests - INFO - Utilisateur connecté avec succès.
+2026-05-12 11:45:50,468 - SauceDemoTests - INFO - Début Scénario 3 : Ajout produit
+2026-05-12 11:45:50,670 - SauceDemoTests - INFO - Capture d'écran enregistrée : screenshots/produit_ajoute_panier_1778579150.png
+2026-05-12 11:45:50,670 - SauceDemoTests - INFO - Produit ajouté au panier et badge vérifié.
+2026-05-12 11:45:50,670 - SauceDemoTests - INFO - Début Scénario 4 : Parcours d'achat complet
+2026-05-12 11:45:50,759 - SauceDemoTests - INFO - Produit vérifié dans le panier.
+2026-05-12 11:45:50,823 - SauceDemoTests - INFO - Passage au checkout...
+2026-05-12 11:45:51,161 - SauceDemoTests - INFO - Prix total vérifié : Total: $32.39
+2026-05-12 11:45:51,311 - SauceDemoTests - INFO - Capture d'écran enregistrée : screenshots/confirmation_achat_finale_1778579151.png
+2026-05-12 11:45:51,311 - SauceDemoTests - INFO - Scénario 4 terminé avec succès.
+2026-05-12 11:45:51,366 - SauceDemoTests - INFO - Début Scénario 5 : Déconnexion
+2026-05-12 11:45:51,366 - pages.inventory_page - INFO - Ouverture du menu latéral
+2026-05-12 11:45:52,019 - pages.inventory_page - INFO - Clic sur le bouton de déconnexion
+2026-05-12 11:45:52,127 - SauceDemoTests - INFO - Déconnexion réussie.
+2026-05-12 11:45:52,127 - SauceDemoTests - INFO - Début Scénario 2 : Connexion refusée
+2026-05-12 11:45:52,428 - SauceDemoTests - INFO - Accès refusé vérifié : Epic sadface: Sorry, this user has been locked out.
+2026-05-12 11:45:52,429 - SauceDemoTests - INFO - Fermeture du navigateur.
